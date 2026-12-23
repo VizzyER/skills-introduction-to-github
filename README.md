@@ -35,3 +35,6 @@
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+## Licensing
+
+The original GitHub Skills materials remain under the [MIT License](LICENSE). Only original contributions owned by VizzyER are covered by [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-VizzyER).
